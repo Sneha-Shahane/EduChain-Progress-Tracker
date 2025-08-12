@@ -18,4 +18,5 @@ To create a transparent and tamper-proof record of academic progress for online 
 - **Gamification:** Add badges and rewards for milestones.
 
 ## 5. Contract Address
-*(To be added after deployment)*
+ST2TNN83AYR4N84DTYS3JRRZEE97F5FR8M2Q4N2XR.On-Chain-Course-Progress
+<img width="1897" height="754" alt="image" src="https://github.com/user-attachments/assets/a6ec2ffc-b369-4bd2-bb39-a33bcd32ed04" />
